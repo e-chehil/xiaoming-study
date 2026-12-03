@@ -1,4 +1,4 @@
-export const SHELL_VERSION="6fc88b890167263f1306671e7db3b32bcb177624a028fe6b6b8b947867e4df23";
+export const SHELL_VERSION="852dbd80869ca831357c8682f4ac7c3f97039eefc90617638f27a21ec2fa5a71";
 export const SHELL_FILES=[
   {
     "path": "answer-exposure.mjs",
@@ -7,8 +7,8 @@ export const SHELL_FILES=[
   },
   {
     "path": "boot.mjs",
-    "bytes": 591,
-    "sha256": "b5ce7be81362deea0ee30df27a16690ba4ddf6ee27346956d186b33d30718652"
+    "bytes": 1220,
+    "sha256": "b19ae46036b2dd50493c0ebaa9870d8445de9423b4ef53de69746b263e5a3b9b"
   },
   {
     "path": "cedict.mjs",
@@ -46,6 +46,16 @@ export const SHELL_FILES=[
     "sha256": "7d0b79852e92d83b30a8092295bd7beecec942fdec2851da07b3b89660d86abc"
   },
   {
+    "path": "data/shape-yima-LICENSE.txt",
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "path": "data/shape-yima.woff2",
+    "bytes": 170884,
+    "sha256": "96ba2dccc032960d15deb876555c1cb6ce5e51c88385a32366e12b9a88a2b1ff"
+  },
+  {
     "path": "encoding.mjs",
     "bytes": 2674,
     "sha256": "36d5b64892138ed30e85381e4cf3579ab974070de09287a3c89062de76123c29"
@@ -62,13 +72,18 @@ export const SHELL_FILES=[
   },
   {
     "path": "focus.css",
-    "bytes": 54027,
-    "sha256": "93ae86ce9283b1c6bf10d90a7e3d0dc58e95f2172d7859afce5cc9a4a3bee937"
+    "bytes": 54111,
+    "sha256": "cb3ccf0d408dde121cec6358969ceebd4bedb69dbcce569a660c58e6d2acc892"
   },
   {
     "path": "fonts/NotoSerifTC-compat.ttf",
     "bytes": 263204,
     "sha256": "77ce1260ac3dffe65ba8f0251ffab40e591267715686bacb7dcec09e8cb70d05"
+  },
+  {
+    "path": "fonts/sky.woff",
+    "bytes": 67900,
+    "sha256": "69777b6a81a2c476ed81610f1e97e965b3ceaceda6f257263e6036a7081c931d"
   },
   {
     "path": "fonts/taiwan-font.json",
@@ -82,8 +97,8 @@ export const SHELL_FILES=[
   },
   {
     "path": "index.html",
-    "bytes": 1495,
-    "sha256": "b341ed857520c31397d587c9971de2349f39a0b74230edf87872f09cee69632e"
+    "bytes": 1544,
+    "sha256": "466fe1b73dc6177851331e10d81daf35410a0d140b57455696da9877fb901272"
   },
   {
     "path": "learning-schema.mjs",
@@ -112,8 +127,8 @@ export const SHELL_FILES=[
   },
   {
     "path": "practice.mjs",
-    "bytes": 95440,
-    "sha256": "8452f59a15252027da478a84606a1988a0f97d7bcd4dbd43f7856270d259864e"
+    "bytes": 96460,
+    "sha256": "9c87f7e8e46c5072253481b050407b7415e09c1efb62d5c5f0a4a3668ec1a938"
   },
   {
     "path": "request.mjs",
@@ -122,13 +137,28 @@ export const SHELL_FILES=[
   },
   {
     "path": "resource-catalog.mjs",
-    "bytes": 1592,
-    "sha256": "968842ace44cc336e13d7c6e76a5d92f90adc7e2555290a25c53c212746eae29"
+    "bytes": 4626,
+    "sha256": "788b28d0936f3444f7082899c50e1fa7b3236072ee41cb558ea7529c82b98f14"
   },
   {
     "path": "resource-store.mjs",
-    "bytes": 5480,
-    "sha256": "a563ceea36c50b077ff9388cd285cff98ce5fa573ee754755846ea92bb7f0d57"
+    "bytes": 6103,
+    "sha256": "586b35d70800568af093124489756cb99d54bcdb3d0fa42aa3b26249488e2ef8"
+  },
+  {
+    "path": "shape-course.mjs",
+    "bytes": 17222,
+    "sha256": "c78e8844178cfba69952e9677eaf3183fb6bd65abc4657e982cdaa1e2b91f998"
+  },
+  {
+    "path": "shape-ui.mjs",
+    "bytes": 25617,
+    "sha256": "25889b2baf9128e3f907e347e53fe056292928106831cff3f50ec5d4e09cc94e"
+  },
+  {
+    "path": "shape.css",
+    "bytes": 7770,
+    "sha256": "859303c3495d27b2899970861d3a8a0e446bd85b8ae6edf2664e9bf54b7a2030"
   },
   {
     "path": "storage.mjs",
@@ -137,8 +167,8 @@ export const SHELL_FILES=[
   },
   {
     "path": "sw.mjs",
-    "bytes": 2459,
-    "sha256": "f9ecc9fa5c278be04837148338f21fc411b9326507ff9e16adead1ab07fdc5a8"
+    "bytes": 2524,
+    "sha256": "f9d227bbf6e7d6a727ff5764237a0b5bc6b6039632e67dce66c207fbfed2834e"
   },
   {
     "path": "teaching.mjs",
@@ -177,8 +207,8 @@ export const SHELL_FILES=[
   },
   {
     "path": "vendor/THIRD_PARTY_NOTICES.md",
-    "bytes": 3022,
-    "sha256": "588d5a2e5b098d2d5f3ce338ffdb75e61b264ce9e4480166199df6da9d4a05f8"
+    "bytes": 3434,
+    "sha256": "a6d00b74b874d5b5a1c2143a98c84029115ae72b032f94e2a0843e3a2d42163f"
   },
   {
     "path": "vendor/ui-traditional-map.json",
@@ -198,7 +228,7 @@ export const SHELL_FILES=[
   {
     "path": "version.json",
     "bytes": 53,
-    "sha256": "8b546c2bf2f9098aef8a5144ac9741dbfc2fe71d5dee2a1d050f41a1250a9248"
+    "sha256": "9f30b8a11bc5588278002f22b3926c64ffaccfa69d9815ea132bc4fe30630189"
   },
   {
     "path": "view-location.mjs",

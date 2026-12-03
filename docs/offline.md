@@ -2,7 +2,7 @@
 
 ## 当前实现
 
-应用版本 1.3.0。完整简中课程、繁中课程、CC-CEDICT 与王码对照各自独立缓存。固定的数据提交、各文件的字节数和 SHA-256 见 `public/resource-catalog.mjs`。
+应用版本 2.0.0。潇明简繁课程、CC-CEDICT、王码表、王码教学索引及各主修方案的教学数据独立缓存。进入新的主修方案只会下载所需的数据，旧版潇明仍可使用原缓存。固定的数据提交、各文件的字节数和 SHA-256 见 `public/resource-catalog.mjs`。
 
 读取顺序为：当前版本的有效本地缓存；缺少时顺序尝试 JSDMirror .com、本站、jsDelivr 官方、GitHub Pages、Netlify，去除重复地址。不会同时竞争下载完整文件；同一资源的并发请求合并，浏览器支持 Web Locks 时跨标签页合并。开发用 localhost 不向外部 CDN 发请求。
 

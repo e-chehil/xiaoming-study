@@ -4,6 +4,7 @@ import {inflateSync} from 'node:zlib';
 import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
 import Ajv from 'ajv';
+import {RESOURCES} from '../public/resource-catalog.mjs';
 import {hydrateCourse,validateCourse,allLessons,practicePool} from '../public/lesson-data.mjs';
 import {encodingSteps} from '../public/encoding.mjs';
 const root=new URL('../public/',import.meta.url);
@@ -72,7 +73,17 @@ export async function checkData(){
   const regionalMeta=await json('fonts/taiwan-font.json'),regionalBytes=await read('fonts/'+regionalMeta.file);assert.equal(sha(regionalBytes),regionalMeta.sha256);
   const covers=fontCovers(regionalBytes),missing=new Set([...regional].filter(c=>!covers(c)));
   assert.deepEqual([...missing].sort(),regionalMeta.fallbackCharacters.slice().sort());assert.ok([...traditional].every(c=>covers(c)));
-  assert.ok([...pua].every(fontCovers(await read('fonts/Yuniversus.woff'))),'A private-use root glyph is missing');
+  const yuCovers=fontCovers(await read('fonts/Yuniversus.woff'));
+  const skyCovers=fontCovers(await read('fonts/sky.woff'));
+  assert.ok([...pua].every(yuCovers),'A private-use root glyph is missing');
+  for(const resource of Object.values(RESOURCES).filter(row=>row.id.startsWith('shape-'))){
+    const raw=await json(resource.path);
+    if(raw.id==='yima')continue; // The browser suite checks its WOFF2 cmap through the actual renderer.
+    const privateRoots=new Set(raw.roots.flatMap(([form])=>[...form]).filter(g=>/\p{Private_Use}/u.test(g)));
+    const covers=raw.id==='tianma'?skyCovers:yuCovers;
+    const missing=[...privateRoots].filter(g=>!covers(g));
+    assert.deepEqual(missing,[],raw.name+' 字根字体缺字');
+  }
   const result={courses,dictionaryEntries:metadata.entries,privateUseRoots:pua.size,regionalGlyphs:regional.size,regionalFallbacks:missing.size};
   console.log('Data verified: '+JSON.stringify(result));return result;
 }

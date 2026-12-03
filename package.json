@@ -1,6 +1,6 @@
 {
   "name": "xiaoming-study",
-  "version": "1.3.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -21,7 +21,7 @@
     "playwright-core": "1.56.1",
     "ajv": "8.20.0"
   },
-  "description": "潇明输入法的简繁学习与间隔复习网站",
+  "description": "潇明、五笔、数字王码与宇浩系列形码的渐进学习和间隔复习网站",
   "license": "UNLICENSED",
   "engines": {
     "node": ">=22"

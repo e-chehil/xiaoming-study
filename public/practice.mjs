@@ -243,7 +243,7 @@ const icon=name=>`<svg viewBox="0 0 24 24" aria-hidden="true">${icons[name]}</sv
 function header(){
   const courseLabel=`当前${COURSES[courseId].name}，切换到${COURSES[courseId==='simplified'?'traditional':'simplified'].name}`;
   return `<header class="app-header">
-    <button class="brand" data-action="resume" aria-label="潇明习字，返回练习"><strong>潇明习字</strong></button>
+    ${route==='practice'?`<button class="brand scheme-brand" data-action="choose-scheme" aria-label="切换主修方案，当前为潇明" aria-haspopup="dialog" title="切换主修方案"><strong>潇明习字</strong>${icon('chevron')}</button>`:'<button class="brand" data-action="resume" aria-label="潇明习字，返回练习"><strong>潇明习字</strong></button>'}
     <nav class="header-nav" aria-label="学习导航">${[['practice','练习'],['library','课程'],['roots','字根'],['stats','记录']].map(([view,title])=>`<a href="${esc(viewURL(location.href,{view,course:courseId,search,filter,stateFilter,page}))}" data-action="${view==='practice'?'resume':'navigate'}" data-view="${view}" ${route===view?'aria-current="page"':''}>${title}</a>`).join('')}</nav>
     <div class="header-tools">
       <button id="course-toggle" class="icon-button course-toggle" data-action="course" data-course="${courseId}" aria-label="${courseLabel}" title="${courseLabel}" ${busy?'disabled aria-busy="true"':''}><span aria-hidden="true">${courseId==='simplified'?'简':'繁'}</span></button>
@@ -730,7 +730,7 @@ function menuView(){
     <button class="solid-button resume-button" data-action="resume"><span>继续练习</span><kbd>Esc</kbd></button>
     <div class="menu-links">${[['library','课程'],['roots','字根'],['dictionary','中英词典'],['stats','记录'],['settings','设置'],['help','操作说明']].map(([view,title])=>`<button data-action="navigate" data-view="${view}">${title}</button>`).join('')}</div>
     <div class="track-choices" aria-label="训练内容">${Object.entries(TRACKS).filter(([key])=>key==='core'||dataset.transferItems?.some(item=>item.type===key)).map(([key,title])=>'<button class="plain-button" data-action="track" data-track="'+key+'" aria-pressed="'+(practiceTrack===key)+'">'+title+(key==='core'?'':' · '+num(dataset.transferStats[key]))+'</button>').join('')}</div>
-    <div class="menu-actions"><button data-action="export">导出进度</button>${Object.keys(cards).length?'<button data-action="review">复习已练内容</button>':''}${undoStack.length?'<button data-action="undo">回到上一题</button>':''}</div>
+    <div class="menu-actions"><button data-action="choose-scheme" aria-haspopup="dialog">切换主修方案</button><button data-action="export">导出进度</button>${Object.keys(cards).length?'<button data-action="review">复习已练内容</button>':''}${undoStack.length?'<button data-action="undo">回到上一题</button>':''}</div>
   </main>`;
 }
 function stateOf(item){const card=cardFor(cards,item);return !item.code?'暂不可练':!card?'未练过':!card.verified?'待巩固':new Date(card.due)<=new Date()?'已到期':'已独立完成';}
@@ -776,6 +776,7 @@ function settingsView(){
       <label class="setting" for="new-per-day"><span><strong id="new-per-day-label">每日新学目标</strong><small id="new-per-day-note">达到目标后仍会继续练习</small></span><span><input id="new-per-day" aria-labelledby="new-per-day-label" aria-describedby="new-per-day-note" name="newPerDay" type="number" min="1" max="200" step="1" value="${settings.newPerDay}" required> 项</span></label>
       <label class="setting" for="retention"><span><strong id="retention-label">目标记忆保持率</strong><small id="retention-note">目标越高，通常需要更频繁地复习</small></span><span><input id="retention" aria-labelledby="retention-label" aria-describedby="retention-note" name="retention" type="number" min="80" max="97" step="1" value="${Math.round(settings.retention*100)}" required> %</span></label>
       </fieldset>
+      <fieldset class="settings-group"><legend>主修方案</legend><div class="setting"><span><strong>潇明</strong><small>为当前方案安排课程与复习</small></span><button type="button" class="plain-button" data-action="choose-scheme" aria-haspopup="dialog">切换方案</button></div></fieldset>
       <fieldset class="settings-group"><legend>编码对照</legend>
       <label class="setting wangma-setting" for="wangma"><span><strong>王码对照</strong><small>逐字显示编码与拆分，点按可放大</small></span><select id="wangma" name="wangma"><option value="">关闭</option>${Object.entries(WANGMA).map(([key,label])=>`<option value="${key}" ${settings.wangma===key?'selected':''}>${esc(label)}</option>`).join('')}</select></label>
       </fieldset>
@@ -899,6 +900,12 @@ document.addEventListener('click',event=>{
   if(!button||button.disabled||busy)return;
   const {action,id,view}=button.dataset;
   if(action==='reload'){app.innerHTML='<main class="loading" id="main-content"><div class="brand-symbol">潇</div><h1 id="loading-status" role="status">正在打开课程…</h1><progress id="download-progress" max="100" value="0" aria-label="课程下载进度" hidden></progress></main>';void initialize();return;}
+  else if(action==='choose-scheme'){
+    clockPause();typeAhead='';
+    void import('./shape-ui.mjs').then(({openSchemePicker})=>openSchemePicker('xiaoming',button,()=>{
+      if(route==='practice'){clockResume();document.querySelector('#code-input')?.focus({preventScroll:true});}
+    })).catch(()=>{clockResume();notify('方案列表暂时无法打开，请重试。');});
+  }
   else if(action==='retry-wangma'){wangmaFailed=false;void prepareWangma();}
   else if(action==='wangma-zoom')openWangmaZoom(button);
   else if(action==='theme')void toggleTheme();

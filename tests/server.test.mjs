@@ -44,7 +44,7 @@ test('local launcher identifies its own project, serves the right files from any
     const url=`http://127.0.0.1:${port}`;
     const identity=await fetch(url+'/__xiaoming_local__').then(response=>response.json());
     assert.equal(identity.app,'xiaoming-study-local');assert.equal(identity.root,root);
-    assert.match(await fetch(url).then(response=>response.text()),/<title>潇明习字<\/title>/);
+    assert.match(await fetch(url).then(response=>response.text()),/<title>形码习字 · 潇明、五笔与宇浩<\/title>/);
     const duplicate=launch(port),[code]=await duplicate.done;
     assert.equal(code,0,duplicate.output());
     assert.match(duplicate.output(),/已经运行/);

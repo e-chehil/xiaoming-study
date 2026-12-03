@@ -1,5 +1,6 @@
 * text=auto eol=lf
 *.woff binary
+*.woff2 binary
 *.ttf binary
 public/data/*-runtime.json -text
 public/data/traditional/*-runtime.json -text

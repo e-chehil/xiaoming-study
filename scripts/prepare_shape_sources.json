@@ -1,0 +1,167 @@
+[
+  {
+    "path": "guanghua_v3.13.0.zip",
+    "url": "https://github.com/forfudan/yuhao-ime-release/releases/download/v3.13.0/guanghua_v3.13.0.zip",
+    "sha256": "50dc74a5b39ca699ea54fc31bb5b8d491c75a99ad3a5cb1e2fc700a3ce714ec0"
+  },
+  {
+    "path": "xingchen_v3.13.0.zip",
+    "url": "https://github.com/forfudan/yuhao-ime-release/releases/download/v3.13.0/xingchen_v3.13.0.zip",
+    "sha256": "63d590883cbf235722a470236a70bebc5440e9991b30aa284176ab4f571dacd0"
+  },
+  {
+    "path": "qingyun_v3.13.0.zip",
+    "url": "https://github.com/forfudan/yuhao-ime-release/releases/download/v3.13.0/qingyun_v3.13.0.zip",
+    "sha256": "96531e502b5db60f1a7927ab5000cd35cb669a4d48a4d07d5ab0602c1af90780"
+  },
+  {
+    "path": "riyue_v3.13.0.zip",
+    "url": "https://github.com/forfudan/yuhao-ime-release/releases/download/v3.13.0/riyue_v3.13.0.zip",
+    "sha256": "5f26866ba23b89e48581aec9a86ecdbe36a7aadb96f05911471b54e4a1964780"
+  },
+  {
+    "path": "lingming_v3.13.0.zip",
+    "url": "https://github.com/forfudan/yuhao-ime-release/releases/download/v3.13.0/lingming_v3.13.0.zip",
+    "sha256": "3cc401d438bf7cf69a41b09e9b74f2cea43f817e3abd38064fddeed761287783"
+  },
+  {
+    "path": "into-v202410011800.zip",
+    "url": "https://github.com/lost-melody/rime-smyh/releases/download/v202410011800/into-v202410011800.zip",
+    "sha256": "130520d9044fa4264ac944c03caf6743e9b0b534a9bd8b7f08ce2e89869e9001"
+  },
+  {
+    "path": "src/public/zigen-light.csv",
+    "url": "https://raw.githubusercontent.com/forfudan/yu/35c072fd4a74ac4ba1cff9a09eece0b889735c79/src/public/zigen-light.csv",
+    "sha256": "b26382f88d38c7feb4d7713d72dbbf64850d33a37098d071f61f5ec158d7f3e1"
+  },
+  {
+    "path": "src/public/zigen-star.csv",
+    "url": "https://raw.githubusercontent.com/forfudan/yu/35c072fd4a74ac4ba1cff9a09eece0b889735c79/src/public/zigen-star.csv",
+    "sha256": "9280437bc558d58d8c73c46767ae707c8d33d3208c28c10d434effcd4f2148bb"
+  },
+  {
+    "path": "src/public/zigen-joy.csv",
+    "url": "https://raw.githubusercontent.com/forfudan/yu/35c072fd4a74ac4ba1cff9a09eece0b889735c79/src/public/zigen-joy.csv",
+    "sha256": "5b6c59754ba6d58a8e056d714abd2390adaaae549c4d6114d8bf73897d3ebc0e"
+  },
+  {
+    "path": "src/public/zigen-ming.csv",
+    "url": "https://raw.githubusercontent.com/forfudan/yu/35c072fd4a74ac4ba1cff9a09eece0b889735c79/src/public/zigen-ming.csv",
+    "sha256": "f1c09c3d3b95333feff7e5a97db2b9826847925297e3feddee90531e235bfcce"
+  },
+  {
+    "path": "src/public/zigen-ling.csv",
+    "url": "https://raw.githubusercontent.com/forfudan/yu/35c072fd4a74ac4ba1cff9a09eece0b889735c79/src/public/zigen-ling.csv",
+    "sha256": "c9866af310a9e8a5694cef68c5ee4cd61254b341a9ac1e5e3d3be182953e2486"
+  },
+  {
+    "path": "src/public/zigen-wafel.csv",
+    "url": "https://raw.githubusercontent.com/forfudan/yu/35c072fd4a74ac4ba1cff9a09eece0b889735c79/src/public/zigen-wafel.csv",
+    "sha256": "b59f745afdaa55406c0d9dea8a97c46a3421fee8e5897db21c7904ed65dffaac"
+  },
+  {
+    "path": "src/public/zigen-moling.csv",
+    "url": "https://raw.githubusercontent.com/forfudan/yu/35c072fd4a74ac4ba1cff9a09eece0b889735c79/src/public/zigen-moling.csv",
+    "sha256": "8bf614daddf1efb55216d5baa57cc49fd87b05f17d4516714920e9e4f2341fc9"
+  },
+  {
+    "path": "moling/moling/moling-output/output-20260603-072215/thread-03/output-encode.txt",
+    "url": "https://raw.githubusercontent.com/Dieken/code_genie/489177c432b0446e051349e05a6950990e2f8687/moling/moling-output/output-20260603-072215/thread-03/output-encode.txt",
+    "sha256": "49d2056a30e67b3f700c241fd7549e306a505c3b3c58a326ae53db6d0969afd5"
+  },
+  {
+    "path": "src/public/zigen-xingyue.csv",
+    "url": "https://raw.githubusercontent.com/forfudan/yu/35c072fd4a74ac4ba1cff9a09eece0b889735c79/src/public/zigen-xingyue.csv",
+    "sha256": "630798eb0efc44b3ba2cf7d9296ee5c0108d87446ecd8dae7ee22dea5487b8cb"
+  },
+  {
+    "path": "xingyue/yuhao/starmoon.full.dict.yaml",
+    "url": "https://raw.githubusercontent.com/PillowMonth/starmoon-ime/5ff01f83bdbc96945f9cd5478eb1c7abcfb12049/yuhao/starmoon.full.dict.yaml",
+    "sha256": "2c89129f2c5337ede14f28b3f071cf2acaa32fd55d97ef19ab757e66231bd06f"
+  },
+  {
+    "path": "xingyue/yuhao/starmoon_sc.words.dict.yaml",
+    "url": "https://raw.githubusercontent.com/PillowMonth/starmoon-ime/5ff01f83bdbc96945f9cd5478eb1c7abcfb12049/yuhao/starmoon_sc.words.dict.yaml",
+    "sha256": "e58a0e6c72823b1814a8fdf93fb7a05226f869c611c83aa601b9017f761c120a"
+  },
+  {
+    "path": "src/public/zigen-yueling.csv",
+    "url": "https://raw.githubusercontent.com/forfudan/yu/35c072fd4a74ac4ba1cff9a09eece0b889735c79/src/public/zigen-yueling.csv",
+    "sha256": "ad72286def17ecca4361e1ded5b867548ddd83711f568dbcf89c782c1c385e7d"
+  },
+  {
+    "path": "yueling/yuhao/yueling.full.dict.yaml",
+    "url": "https://raw.githubusercontent.com/PillowMonth/yueling-ime/79e82e4f087a4ac872a054e22ea27c6deeed7e57/yuhao/yueling.full.dict.yaml",
+    "sha256": "303b5c62b78e4414386b4faeb6fd201a8cd4fd88e68309833c153fc6de2dc0ba"
+  },
+  {
+    "path": "yueling/yuhao/yueling_sc.words.dict.yaml",
+    "url": "https://raw.githubusercontent.com/PillowMonth/yueling-ime/79e82e4f087a4ac872a054e22ea27c6deeed7e57/yuhao/yueling_sc.words.dict.yaml",
+    "sha256": "e91d2fee9d817d5d214a0248aa4d295fd7403d93eda144056325bf234fb429f2"
+  },
+  {
+    "path": "yueling/yuhao/yueling_tc.words.dict.yaml",
+    "url": "https://raw.githubusercontent.com/PillowMonth/yueling-ime/79e82e4f087a4ac872a054e22ea27c6deeed7e57/yuhao/yueling_tc.words.dict.yaml",
+    "sha256": "97c2aadc35d2477487f4bba93406a8c2d3cd3d4f9caea6c56b16be38423c4ce4"
+  },
+  {
+    "path": "src/public/zigen-yaoling.csv",
+    "url": "https://raw.githubusercontent.com/forfudan/yu/35c072fd4a74ac4ba1cff9a09eece0b889735c79/src/public/zigen-yaoling.csv",
+    "sha256": "f032b3378dc596b2ade5f4326b08e329deb41def9955498c73a16e9596999610"
+  },
+  {
+    "path": "yaoling/Rime/yuhao/yaoling.full.dict.yaml",
+    "url": "https://raw.githubusercontent.com/Evildoer-Yao/yaoling-ime/66983cc239cb58c685cede4dc5607bc7ef8b95e4/Rime/yuhao/yaoling.full.dict.yaml",
+    "sha256": "8a7c44ee87a642b61e981c5ebeabe92896abce8c46ea4ddfb7d37ee455df32bd"
+  },
+  {
+    "path": "yaoling/Rime/yuhao/yaoling_sc.words.dict.yaml",
+    "url": "https://raw.githubusercontent.com/Evildoer-Yao/yaoling-ime/66983cc239cb58c685cede4dc5607bc7ef8b95e4/Rime/yuhao/yaoling_sc.words.dict.yaml",
+    "sha256": "c55026b333cb953869ab1808c37474192a5a5a92c806f855ba69fd04fd97efdb"
+  },
+  {
+    "path": "yaoling/Rime/yuhao/yaoling_tc.words.dict.yaml",
+    "url": "https://raw.githubusercontent.com/Evildoer-Yao/yaoling-ime/66983cc239cb58c685cede4dc5607bc7ef8b95e4/Rime/yuhao/yaoling_tc.words.dict.yaml",
+    "sha256": "34d75355c8063e3e548d01e529a7e4353948655282cf0529ca22487681c8a484"
+  },
+  {
+    "path": "src/public/zigen-weiyang.csv",
+    "url": "https://raw.githubusercontent.com/forfudan/yu/35c072fd4a74ac4ba1cff9a09eece0b889735c79/src/public/zigen-weiyang.csv",
+    "sha256": "a65ec277a847428cee3fa0fc35bb70b1366125310a4c293ee1f3e0cb281ff3ea"
+  },
+  {
+    "path": "weiyang/Rime/yuhao/weiyang.full.dict.yaml",
+    "url": "https://raw.githubusercontent.com/Evildoer-Yao/weiyang-ime/c22eac6bcc153b924c28abbd2c36e334bca3619b/Rime/yuhao/weiyang.full.dict.yaml",
+    "sha256": "5b0170e3c82172c1633a42eac882c494d1cf3734e680dc61022a472a0fea0d42"
+  },
+  {
+    "path": "weiyang/Rime/yuhao/weiyang_sc.words.dict.yaml",
+    "url": "https://raw.githubusercontent.com/Evildoer-Yao/weiyang-ime/c22eac6bcc153b924c28abbd2c36e334bca3619b/Rime/yuhao/weiyang_sc.words.dict.yaml",
+    "sha256": "934ef29e08c84bb1bae80cfe38900ec886d1adcb9c9235d5ac55bb12bf26b25b"
+  },
+  {
+    "path": "weiyang/Rime/yuhao/weiyang_tc.words.dict.yaml",
+    "url": "https://raw.githubusercontent.com/Evildoer-Yao/weiyang-ime/c22eac6bcc153b924c28abbd2c36e334bca3619b/Rime/yuhao/weiyang_tc.words.dict.yaml",
+    "sha256": "a7bfcd6921f0e1425b25c39264c854131fa5907533713a648783e316aaf5765d"
+  },
+  {
+    "path": "yima/src/public/easy-code/chaifen.json",
+    "url": "https://raw.githubusercontent.com/yb6b/yima/29545338b3cee98a85962d4cd19ee259bd988e4b/src/public/easy-code/chaifen.json",
+    "sha256": "0dfb1e5c3bd058f54a9d9ab5662eca2fafbe1cd04e0ebb743138ff2d7f48acd2"
+  },
+  {
+    "path": "yima/src/public/easy-code/zigen.json",
+    "url": "https://raw.githubusercontent.com/yb6b/yima/29545338b3cee98a85962d4cd19ee259bd988e4b/src/public/easy-code/zigen.json",
+    "sha256": "b5689e222287a8a468c9fcb825efe7929be1175c3addd0b87390d4b927f57466"
+  },
+  {
+    "path": "yima/src/public/outi-yima.woff2",
+    "url": "https://raw.githubusercontent.com/yb6b/yima/29545338b3cee98a85962d4cd19ee259bd988e4b/src/public/outi-yima.woff2",
+    "sha256": "96ba2dccc032960d15deb876555c1cb6ce5e51c88385a32366e12b9a88a2b1ff"
+  },
+  {
+    "path": "yima/LICENSE",
+    "url": "https://raw.githubusercontent.com/yb6b/yima/29545338b3cee98a85962d4cd19ee259bd988e4b/LICENSE",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  }
+]

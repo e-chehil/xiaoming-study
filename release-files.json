@@ -1,10 +1,10 @@
 {
-  "version": "1.3.0",
+  "version": "2.0.0",
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 301,
-      "sha256": "630568be9d2ee4d581eba9c5fdbffd0771c3f49debdba7d6757b47d9958762d1"
+      "bytes": 316,
+      "sha256": "0c776892cd10d203ed0ae70edc3b390315dd1771566232ec954e39f76f8c1cb6"
     },
     {
       "path": ".github/workflows/site.yml",
@@ -18,13 +18,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 3452,
-      "sha256": "be4bf2887ff602faae6f2c136930b37fc2605b80536d6960160f008e8cc63c94"
+      "bytes": 3915,
+      "sha256": "e41ada1adfdf23034ec9c320ca92ee2d020da13bad441a2924a0410b110db8ce"
     },
     {
       "path": "README.md",
-      "bytes": 4324,
-      "sha256": "1489038b1ab9d8c60d2bb4a118e2c3a3d9d430a0ce77812edae5388f978a5d30"
+      "bytes": 5575,
+      "sha256": "35d0df26791bab74a627f2d305eaf80b085b5352a3ed8141d1baeb7c3ee61078"
     },
     {
       "path": "data/curriculum-ranks.json",
@@ -43,8 +43,13 @@
     },
     {
       "path": "docs/offline.md",
-      "bytes": 4935,
-      "sha256": "722418b66550dd20c8ff2f849c6e681459eb64393d57692844a5f49e3bce7e9d"
+      "bytes": 5054,
+      "sha256": "5ea3612c6cd3f579f2db7b5a222e55140e8f0659a41025ccaf399e4bb010b62a"
+    },
+    {
+      "path": "docs/shape-sources.md",
+      "bytes": 8246,
+      "sha256": "d82b49384e0c8d33181019ea69b9c69db410d551080a8419f633786fc7bccb7b"
     },
     {
       "path": "netlify.toml",
@@ -54,12 +59,12 @@
     {
       "path": "package-lock.json",
       "bytes": 3394,
-      "sha256": "d0307b4b33a75b8597c774e39212f724d8a1a6e68ac3f6f28f33d66dbdacd492"
+      "sha256": "5630b8862774ed2ce27b23d2cef80f2c284f4f10c7e38e57284be903552ab30e"
     },
     {
       "path": "package.json",
-      "bytes": 983,
-      "sha256": "4fe6281e800cc3dccfbea9234b2e2dae42882dee55cba6985d9877dfdaf942e8"
+      "bytes": 1019,
+      "sha256": "4588d23c295d4358b37edb68c0b913c99f17c996abc07a2e563f1a82eb387435"
     },
     {
       "path": "public/.nojekyll",
@@ -73,8 +78,8 @@
     },
     {
       "path": "public/boot.mjs",
-      "bytes": 591,
-      "sha256": "b5ce7be81362deea0ee30df27a16690ba4ddf6ee27346956d186b33d30718652"
+      "bytes": 1220,
+      "sha256": "b19ae46036b2dd50493c0ebaa9870d8445de9423b4ef53de69746b263e5a3b9b"
     },
     {
       "path": "public/cedict.mjs",
@@ -122,6 +127,96 @@
       "sha256": "7d0b79852e92d83b30a8092295bd7beecec942fdec2851da07b3b89660d86abc"
     },
     {
+      "path": "public/data/shape-joy.json",
+      "bytes": 1717591,
+      "sha256": "9b4ab3139313c2534ef1708ef8b90db1f1fedcca1f42cac6391f53d097f396e1"
+    },
+    {
+      "path": "public/data/shape-light.json",
+      "bytes": 1711849,
+      "sha256": "7852d4fd86b2c142279c71585168c45f7aeda4705241ff51185ae0b43398c1da"
+    },
+    {
+      "path": "public/data/shape-ling.json",
+      "bytes": 1719819,
+      "sha256": "426e0518c633c4e27386397a53dca68eb94d9abbcb1c21efadf1da480107a73b"
+    },
+    {
+      "path": "public/data/shape-ming.json",
+      "bytes": 1782935,
+      "sha256": "ec34a8827b614754d6185d2ec42312c3f7631c050f513f338ba9990454467ee3"
+    },
+    {
+      "path": "public/data/shape-moling.json",
+      "bytes": 212767,
+      "sha256": "74a7d0c8fc414905601a628d6ce772a76749f29856d08bb5284ede34cf4aaf4b"
+    },
+    {
+      "path": "public/data/shape-sbmm.json",
+      "bytes": 1392111,
+      "sha256": "7cff3b627d09892cdd4e3395afc9c671d7a2fc45843742a45fcf8713541eda27"
+    },
+    {
+      "path": "public/data/shape-star.json",
+      "bytes": 1719505,
+      "sha256": "a3060b78ab629479ca435d6fd1b3ec854b36ff4066968aed1a8950feb41d843c"
+    },
+    {
+      "path": "public/data/shape-tianma.json",
+      "bytes": 1538599,
+      "sha256": "799e4a484894dfd1f7de42af82fb0d654f9f617a40575af4d919f592f9d941bd"
+    },
+    {
+      "path": "public/data/shape-wafel.json",
+      "bytes": 204792,
+      "sha256": "32045694b347df9ec08cdb9edf4b4138a4ee935721680b8f0db027083baa29c4"
+    },
+    {
+      "path": "public/data/shape-wangma-order.json",
+      "bytes": 951478,
+      "sha256": "88aacdc1b8504ca591c8775eff7b9c880266d198f561916e4b328934f09093b2"
+    },
+    {
+      "path": "public/data/shape-weiyang.json",
+      "bytes": 1695480,
+      "sha256": "725994aae4060c4f2a5105a965386c7f39cfd93f92fbb3ac9b23d5d578ad3d0e"
+    },
+    {
+      "path": "public/data/shape-xingyue.json",
+      "bytes": 1225819,
+      "sha256": "5f4d47b99a22a696c689d47576239f98a459301f6b92fd89292bad0eb8894a09"
+    },
+    {
+      "path": "public/data/shape-xuma.json",
+      "bytes": 791387,
+      "sha256": "058419e0d20e1d9d036ab6e69fb1ccef4a460db76d2836f877163d26060fd6b4"
+    },
+    {
+      "path": "public/data/shape-yaoling.json",
+      "bytes": 1685943,
+      "sha256": "ac576ae8992a3a304922e21aa55716bd478a3a61d45d018b01e95baf126ae8e3"
+    },
+    {
+      "path": "public/data/shape-yima-LICENSE.txt",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "public/data/shape-yima.json",
+      "bytes": 231659,
+      "sha256": "c1a5e174239fe2e2f97ac91639ee510c0e28b18eaf8046c5031c6d4e5a3d845d"
+    },
+    {
+      "path": "public/data/shape-yima.woff2",
+      "bytes": 170884,
+      "sha256": "96ba2dccc032960d15deb876555c1cb6ce5e51c88385a32366e12b9a88a2b1ff"
+    },
+    {
+      "path": "public/data/shape-yueling.json",
+      "bytes": 1681751,
+      "sha256": "99fc329346050b1079452a0b45ee0dcc277ecb0a4b8fd3a34cca02596c461233"
+    },
+    {
       "path": "public/data/traditional/learning-runtime.json",
       "bytes": 12442409,
       "sha256": "3698ac5ca22e63756e48aeb6ce7f1c6ad268f2067079df3b00f2a76345aeea59"
@@ -148,8 +243,8 @@
     },
     {
       "path": "public/focus.css",
-      "bytes": 54027,
-      "sha256": "93ae86ce9283b1c6bf10d90a7e3d0dc58e95f2172d7859afce5cc9a4a3bee937"
+      "bytes": 54111,
+      "sha256": "cb3ccf0d408dde121cec6358969ceebd4bedb69dbcce569a660c58e6d2acc892"
     },
     {
       "path": "public/fonts/NotoSerifTC-compat.ttf",
@@ -162,14 +257,19 @@
       "sha256": "977bcb7365973089dcf5e74546a3daa313135ef894b1b73f449a29e13ed74e6d"
     },
     {
+      "path": "public/fonts/sky.woff",
+      "bytes": 67900,
+      "sha256": "69777b6a81a2c476ed81610f1e97e965b3ceaceda6f257263e6036a7081c931d"
+    },
+    {
       "path": "public/fonts/taiwan-font.json",
       "bytes": 10616,
       "sha256": "105a83548b97c8ca820f3fcb73ad00e8196396a08cd797294cf18e8be74c4de1"
     },
     {
       "path": "public/index.html",
-      "bytes": 1495,
-      "sha256": "b341ed857520c31397d587c9971de2349f39a0b74230edf87872f09cee69632e"
+      "bytes": 1544,
+      "sha256": "466fe1b73dc6177851331e10d81daf35410a0d140b57455696da9877fb901272"
     },
     {
       "path": "public/learning-schema.mjs",
@@ -198,13 +298,13 @@
     },
     {
       "path": "public/offline-shell.mjs",
-      "bytes": 6261,
-      "sha256": "ef8417f09583bf8a2b9138abe652cefe466b95159d14378115b130aaa7d67037"
+      "bytes": 7117,
+      "sha256": "f56fa87159df0f45d63a38a38ff73d29f413e20e608d807361e697889cfc33d9"
     },
     {
       "path": "public/practice.mjs",
-      "bytes": 95440,
-      "sha256": "8452f59a15252027da478a84606a1988a0f97d7bcd4dbd43f7856270d259864e"
+      "bytes": 96460,
+      "sha256": "9c87f7e8e46c5072253481b050407b7415e09c1efb62d5c5f0a4a3668ec1a938"
     },
     {
       "path": "public/request.mjs",
@@ -213,13 +313,28 @@
     },
     {
       "path": "public/resource-catalog.mjs",
-      "bytes": 1592,
-      "sha256": "968842ace44cc336e13d7c6e76a5d92f90adc7e2555290a25c53c212746eae29"
+      "bytes": 4626,
+      "sha256": "788b28d0936f3444f7082899c50e1fa7b3236072ee41cb558ea7529c82b98f14"
     },
     {
       "path": "public/resource-store.mjs",
-      "bytes": 5480,
-      "sha256": "a563ceea36c50b077ff9388cd285cff98ce5fa573ee754755846ea92bb7f0d57"
+      "bytes": 6103,
+      "sha256": "586b35d70800568af093124489756cb99d54bcdb3d0fa42aa3b26249488e2ef8"
+    },
+    {
+      "path": "public/shape-course.mjs",
+      "bytes": 17222,
+      "sha256": "c78e8844178cfba69952e9677eaf3183fb6bd65abc4657e982cdaa1e2b91f998"
+    },
+    {
+      "path": "public/shape-ui.mjs",
+      "bytes": 25617,
+      "sha256": "25889b2baf9128e3f907e347e53fe056292928106831cff3f50ec5d4e09cc94e"
+    },
+    {
+      "path": "public/shape.css",
+      "bytes": 7770,
+      "sha256": "859303c3495d27b2899970861d3a8a0e446bd85b8ae6edf2664e9bf54b7a2030"
     },
     {
       "path": "public/storage.mjs",
@@ -228,8 +343,8 @@
     },
     {
       "path": "public/sw.mjs",
-      "bytes": 2459,
-      "sha256": "f9ecc9fa5c278be04837148338f21fc411b9326507ff9e16adead1ab07fdc5a8"
+      "bytes": 2524,
+      "sha256": "f9d227bbf6e7d6a727ff5764237a0b5bc6b6039632e67dce66c207fbfed2834e"
     },
     {
       "path": "public/teaching.mjs",
@@ -263,8 +378,8 @@
     },
     {
       "path": "public/vendor/THIRD_PARTY_NOTICES.md",
-      "bytes": 3022,
-      "sha256": "588d5a2e5b098d2d5f3ce338ffdb75e61b264ce9e4480166199df6da9d4a05f8"
+      "bytes": 3434,
+      "sha256": "a6d00b74b874d5b5a1c2143a98c84029115ae72b032f94e2a0843e3a2d42163f"
     },
     {
       "path": "public/vendor/Yuhao-CC-BY-NC-ND-4.0.txt",
@@ -289,7 +404,7 @@
     {
       "path": "public/version.json",
       "bytes": 53,
-      "sha256": "8b546c2bf2f9098aef8a5144ac9741dbfc2fe71d5dee2a1d050f41a1250a9248"
+      "sha256": "9f30b8a11bc5588278002f22b3926c64ffaccfa69d9815ea132bc4fe30630189"
     },
     {
       "path": "public/view-location.mjs",
@@ -313,8 +428,8 @@
     },
     {
       "path": "scripts/check-data.mjs",
-      "bytes": 6059,
-      "sha256": "16127ee01058e901cbdece1e60b3ddc69671c3106582a593c75b0228bb3b45ba"
+      "bytes": 6735,
+      "sha256": "325c3ba859e614fd149e3dfa0d91acd0f7606e12c48641b245b1967a940b1d48"
     },
     {
       "path": "scripts/check-release.mjs",
@@ -332,9 +447,34 @@
       "sha256": "d491685763aa1d71bcc96e46793bac864ac34679489433225167f101a738389f"
     },
     {
+      "path": "scripts/prepare_external_shapes.py",
+      "bytes": 6196,
+      "sha256": "2d71c42e2767921f01a5ae53b54bfe6af8c57b987fd635f2fd72c8c20a530087"
+    },
+    {
+      "path": "scripts/prepare_shape_courses.py",
+      "bytes": 12105,
+      "sha256": "f76505f61064297d27b3b9755f0f19933aebafa5547813683db0168a7953fe95"
+    },
+    {
+      "path": "scripts/prepare_shape_sources.json",
+      "bytes": 8919,
+      "sha256": "de2b6036a5b50620450133db8e2ee938fc9c516da1eedc11e798d1939779aa6e"
+    },
+    {
+      "path": "scripts/prepare_tianma.py",
+      "bytes": 4566,
+      "sha256": "db13580a4cba96004bacd2fd745760fbd71c223ef5f561e6f4f667cbfc6be173"
+    },
+    {
       "path": "scripts/prepare_wangma.py",
       "bytes": 5921,
       "sha256": "68f55ee003f0b3ddb8d7603687c0620c520994a58a32f2874cfa2c96021cf4e2"
+    },
+    {
+      "path": "scripts/prepare_wangma_course.py",
+      "bytes": 2321,
+      "sha256": "71e3ca70e7561e3f455f369d0f41cffaca368155abb45d20bd4a67c95858b10a"
     },
     {
       "path": "scripts/serve.mjs",
@@ -343,8 +483,8 @@
     },
     {
       "path": "scripts/test-browser.mjs",
-      "bytes": 1734,
-      "sha256": "1eca254184f33beb24f20e5f97ac121604ebff7c6b2c6a826951c13e7df10f30"
+      "bytes": 1800,
+      "sha256": "0aaadfe7e522e65d259a265ddbbabc32d7fdaa7112f862fa57b36e57f047399c"
     },
     {
       "path": "scripts/update-manifest.mjs",
@@ -353,8 +493,8 @@
     },
     {
       "path": "scripts/update-offline.mjs",
-      "bytes": 1226,
-      "sha256": "c0345d77728f789d67b8ee52ef019e4bbfe6938113bb2d6f6711e786d5edd2f6"
+      "bytes": 1230,
+      "sha256": "4b0d772689492705eb6a803418382885805eb45ff4c12a3b106c9d3db12c17ee"
     },
     {
       "path": "start.cmd",
@@ -468,8 +608,28 @@
     },
     {
       "path": "tests/server.test.mjs",
-      "bytes": 2792,
-      "sha256": "da7fd2895f74fb217ecf371c9769ae0484825511804612335fbdb11f8bd20278"
+      "bytes": 2820,
+      "sha256": "6c3f01cca105b2bad24e8af2ff65c62710c388d84f7a79b9a0fe5c98ded60401"
+    },
+    {
+      "path": "tests/shape-browser.mjs",
+      "bytes": 9156,
+      "sha256": "3e4ff30a91ca701972256757eb11bd6df1d405e29a1bb6bab8a63a05f110995c"
+    },
+    {
+      "path": "tests/shape-catalog-browser.mjs",
+      "bytes": 1773,
+      "sha256": "0d4b525cafa9f12bdfb3230aac1eab364bed4fd96229c2f68d5e5d50c4267ed8"
+    },
+    {
+      "path": "tests/shape-course.test.mjs",
+      "bytes": 4866,
+      "sha256": "db9b07ca42f7b80bae4147e9faaa3ff762a8cabf2fb78d828c52c5cb8235ef52"
+    },
+    {
+      "path": "tests/shape-fonts.mjs",
+      "bytes": 2205,
+      "sha256": "810b4be0a35376cde9d2f20fcc1cae5af8712de12f4e28a361b7400c4bbe0587"
     },
     {
       "path": "tests/support/browser.mjs",

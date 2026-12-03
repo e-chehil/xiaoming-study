@@ -4,6 +4,8 @@
 
 | 内容 | 来源 | 条件与随附声明 |
 | --- | --- | --- |
+| 宇浩系列与大观课程 | [宇浩官网](https://shurufa.app/docs/)及各方案作者的发布资料 | 各方案有独立的来源版本、取码依据与收录范围，见仓库中的 `docs/shape-sources.md` |
+| 天码 | [宋天的天码官网](https://soongsky.com/sky/) | 使用作者提供的编码、拆分、Rime 词典和原版 sky.woff；宇浩官网补充字根表的出处见课程数据说明 |
 | 王码七方案的编码、字根拆分及图像 | 王码公司「王码字根查典」 | 保留原查询顺序及字根图像，BMP 无损转为 PNG。图像归原权利人所有。[原查询](http://www.wangma.net.cn/search.aspx?sm=7) |
 | FSRS 实现 | ts-fsrs 5.4.2 | MIT，`./FSRS-LICENSE.txt` |
 | 固定版本的潇明上游算法与码表 | [Dieken/code_genie](https://github.com/Dieken/code_genie/tree/55e783c3973b125d3f56baac534b796c76df87a5) | 上游仓库 MIT，`./CodeGenie-MIT.txt`；不据此为其他来源数据重新授权 |

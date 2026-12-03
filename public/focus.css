@@ -636,3 +636,5 @@ html.compact-practice{overflow:hidden;scrollbar-gutter:auto}
 .short-practice .practice[data-item-type='word']:has(.wangma-reference) .pronunciation{display:grid;grid-template-columns:auto auto;justify-content:center;max-width:none;flex:none;white-space:nowrap;gap:0 4px}
 .short-practice .practice[data-item-type='word']:has(.wangma-reference) .reading-zhuyin{grid-column:1/-1}
 .short-practice .practice[data-item-type='word']:has(.wangma-reference) .reading-pinyin:last-child{grid-column:1/-1}
+
+.scheme-brand{gap:4px}.scheme-brand svg{width:16px;height:16px;color:var(--muted)}

@@ -1,10 +1,18 @@
 import {RESOURCES,resourceSources} from './resource-catalog.mjs';
 import {hydrateCourse} from './lesson-data.mjs';
 import {validateWangma} from './wangma.mjs';
+import {validateShapeResource} from './shape-course.mjs';
 export const scopePrefix=base=>'xiaoming-study:'+new URL('./',base).href+':';
 export async function validateResource(data,record){
   if(record.id==='wangma') validateWangma(data);
-  else if(record.id==='dictionary'){
+  else if(record.id==='wangma-order'){
+    if(data?.version!==1 || typeof data.characters!=='string' || !data.characters.length ||
+       !Array.isArray(data.words) || !data.words.length || data.words.some(word=>typeof word!=='string'||[...word].length<2) ||
+       !Array.isArray(data.imageNames) || data.imageNames.length!==866 ||
+       data.imageNames.some(name=>typeof name!=='string'||!/^(?:[A-Y]\d{2}|[1-9]\d)$/.test(name))) throw new Error('王码课程顺序无效');
+  }else if(record.id.startsWith('shape-')){
+    validateShapeResource(data,record.id);
+  }else if(record.id==='dictionary'){
     if(data?.version!==1||!Array.isArray(data.entries)||data.entries.length!==data.source?.entries||!data.entries.length)throw new Error('词典结构无效');
     for(const row of data.entries)if(!Array.isArray(row)||row.length!==5||row.slice(0,3).some(v=>typeof v!=='string')||!Array.isArray(row[3])||row[3].some(v=>typeof v!=='string')||!Number.isSafeInteger(row[4]))throw new Error('词典条目无效');
   }else{if(data?.course!==record.id)throw new Error('课程不匹配');hydrateCourse(data);}
